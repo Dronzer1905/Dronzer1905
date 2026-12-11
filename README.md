@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Building;Autonomous+underwater+%26+mobile+robots;ROS+2+%7C+SLAM+%7C+Computer+Vision+%7C+Embedded" alt="Typing SVG" />
 
-<h3>Research &amp; Development Head @ <a href="https://github.com/Dreadnought-Robotics">Dreadnought Robotics</a></h3>
+<h3>Embedded Robotics Intern@ Rekise Marine Pvt Ltd</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dronzer1905/Dronzer1905/output/github-snake-dark.svg" />
